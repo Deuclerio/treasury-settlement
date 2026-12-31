@@ -1,0 +1,16 @@
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+[Tt]est[Rr]esult*/
+coverage*
+*.nupkg
+artifacts/
+.DS_Store
+Thumbs.db
+appsettings.*.local.json

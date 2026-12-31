@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TreasurySettlement.Api/TreasurySettlement.Api.csproj" />
+    <Project Path="src/TreasurySettlement.Application/TreasurySettlement.Application.csproj" />
+    <Project Path="src/TreasurySettlement.Domain/TreasurySettlement.Domain.csproj" />
+    <Project Path="src/TreasurySettlement.Infrastructure/TreasurySettlement.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TreasurySettlement.UnitTests/TreasurySettlement.UnitTests.csproj" />
+  </Folder>
+</Solution>
